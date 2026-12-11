@@ -1,0 +1,10 @@
+.env
+data/
+__pycache__/
+*.pyc
+*.db
+*.db-wal
+*.db-shm
+android_app/.gradle/
+android_app/build/
+android_app/app/build/

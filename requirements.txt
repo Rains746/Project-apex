@@ -1,0 +1,17 @@
+# Phase 1: Backend & Core Foundation
+fastapi>=0.115.0,<1.0.0
+uvicorn[standard]>=0.30.0,<1.0.0
+pydantic>=2.7.0,<3.0.0
+httpx>=0.23.3,<1.0.0
+
+# Phase 4: Computer Vision (installed in Phase 4)
+# opencv-python-headless>=4.10.0
+# ultralytics>=8.3.0
+# numpy>=1.26.0
+
+# Phase 5: Groq AI Integration (installed in Phase 5)
+# groq>=0.11.0
+
+# Phase 10: Reinforcement Learning (installed in Phase 10)
+# torch>=2.3.0
+# gymnasium>=0.29.1
